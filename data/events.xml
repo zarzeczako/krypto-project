@@ -1,0 +1,108 @@
+<events>
+  <event>
+    <title>NFT „Everydays” Beeple’a sprzedane za $69 mln</title>
+    <category>popkultura</category>
+    <date>2021-04-11</date>
+  </event>
+  <event>
+    <title>El Salvador przyjmuje Bitcoina jako oficjalny środek płatniczy</title>
+    <category>popkultura</category>
+    <date>2021-06-09</date>
+  </event>
+  <event>
+    <title>Bitcoin osiąga pierwszy raz $20,000</title>
+    <category>finanse</category>
+    <date>2017-12-17</date>
+  </event>
+  <event>
+    <title>Pęknięcie bańki altcoinowej → masowe spadki</title>
+    <category>finanse</category>
+    <date>2018-01-16</date>
+  </event>
+  <event>
+    <title>Bitcoin osiąga ATH ~$69,000</title>
+    <category>finanse</category>
+    <date>2021-11-10</date>
+  </event>
+  <event>
+    <title>Upadek ekosystemu Terra (LUNA, UST)</title>
+    <category>finanse</category>
+    <date>2022-05-12</date>
+  </event>
+  <event>
+    <title>Upadek giełdy FTX i aresztowanie Sama Bankman-Frieda</title>
+    <category>finanse</category>
+    <date>2022-11-11</date>
+  </event>
+  <event>
+    <title>Bitcoin zyskuje po zatwierdzeniu pierwszych ETF-ów na futures BTC</title>
+    <category>finanse</category>
+    <date>2023-10-17</date>
+  </event>
+  <event>
+    <title>SEC zatwierdza ETF-y spot na Bitcoina w USA</title>
+    <category>finanse</category>
+    <date>2024-01-10</date>
+  </event>
+  <event>
+    <title>Atak hakerski na Coincheck (kradzież 500 mln NEM)</title>
+    <category>cyberbezpieczeństwo</category>
+    <date>2018-01-26</date>
+  </event>
+  <event>
+    <title>Exploit na Poly Network: skradziono $600 mln (częściowo zwrócone)</title>
+    <category>cyberbezpieczeństwo</category>
+    <date>2021-08-10</date>
+  </event>
+  <event>
+    <title>Atak na giełdę HTX i Heco Chain – straty ponad $100 mln</title>
+    <category>cyberbezpieczeństwo</category>
+    <date>2023-11-22</date>
+  </event>
+  <event>
+    <title>El Salvador legalizuje Bitcoina jako środek płatniczy (decyzja prezydenta Nayiba Bukele)</title>
+    <category>polityka</category>
+    <date>2021-06-09</date>
+  </event>
+  <event>
+    <title>Wojna Rosja–Ukraina: wzrost znaczenia kryptowalut jako alternatywnego środka transferu pieniędzy</title>
+    <category>polityka</category>
+    <date>2022-03-01</date>
+  </event>
+  <event>
+    <title>Rosja zapowiada użycie kryptowalut w międzynarodowym handlu (ominiecie sankcji)</title>
+    <category>polityka</category>
+    <date>2022-05-01</date>
+  </event>
+  <event>
+    <title>Republikanie w USA proponują ustawę ograniczającą rolę CBDC</title>
+    <category>polityka</category>
+    <date>2023-01-01</date>
+  </event>
+  <event>
+    <title>Donald Trump oficjalnie ogłasza poparcie dla kryptowalut</title>
+    <category>polityka</category>
+    <date>2024-07-01</date>
+  </event>
+  <event>
+    <title>Donald Trump wygrywa wybory prezydenckie w USA</title>
+    <category>polityka</category>
+    <date>2025-01-20</date>
+  </event>
+  <event>
+    <title>Trump ogłasza plan ws. promowania innowacji blockchain w USA</title>
+    <category>polityka</category>
+    <date>2025-02-10</date>
+  </event>
+  <event>
+    <title>Nigeria znosi ograniczenia wobec kryptowalut</title>
+    <category>polityka</category>
+    <date>2023-06-01</date>
+  </event>
+  <event>
+    <title>Unia Europejska zatwierdza regulacje MiCA</title>
+    <category>polityka</category>
+    <date>2022-12-01</date>
+  </event>
+    
+  <event><title>Gubernator Florydy zakazuje użycia CBDC w stanie</title><category>polityka</category><date>2023-04-01</date></event></events>

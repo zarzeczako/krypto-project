@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Krypto Dashboard</title>
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar2">
+        <h4>Import danych</h4>
+        <button onclick="importEvents('json')">Import wydarzeń JSON</button>
+        <button onclick="importEvents('xml')">Import wydarzeń XML</button>
+        <button onclick="importCryptos('json')">Import kryptowalut JSON</button>
+        <button onclick="importCryptos('xml')">Import kryptowalut XML</button>
+        <h4>Analiza danych</h4>
+        <button onclick="window.location.href='/analysis'">Indywidualna analiza wydarzeń</button>
+        <button onclick="logout()" style="background-color:#ff4757; margin-top:auto;">Wyloguj</button>
+        <div id="status" class="status">Ładowanie danych z bazy...</div>
+    </div>
+
+    <div class="main">
+        <div class="header">Panel główny – Kryptopol</div>
+        
+    </div>
+
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

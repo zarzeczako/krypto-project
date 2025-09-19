@@ -1,0 +1,155 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    background-color: #f0f2f5;
+}
+
+.sidebar {
+    width: 20%;
+    background-color: #2f3542;
+    color: white;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.sidebar h4, .sidebar h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.sidebar label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.sidebar input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.1);
+}
+
+.sidebar select {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.sidebar button {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #57606f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.sidebar button:hover {
+    background-color: #747d8c;
+}
+
+.sidebar2 {
+    width: 220px;
+    background-color: #2f3542;
+    color: white;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar2 h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sidebar2 button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #57606f;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.sidebar2 button:hover {
+    background-color: #747d8c;
+}
+
+
+#crypto-checkboxes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.main {
+    flex-grow: 1;
+    padding: 30px;
+}
+
+.main h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+canvas {
+    margin-bottom: 40px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.select2-container--classic .select2-selection--multiple {
+    background-color: #ffffff;
+    border: 1px solid #2f3542;
+    border-radius: 6px;
+    min-height: 38px;
+    color: #2f3542;
+    font-size: 14px;
+}
+
+.select2-container--classic .select2-selection--multiple .select2-selection__choice {
+    background-color: #57606f;
+    color: white;
+    border: none;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+
+.select2-container--classic .select2-results__option--highlighted {
+    background-color: #747d8c;
+    color: white;
+}
+
+
+.header {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.status {
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px #ccc;
+    margin-top: 15px;
+    margin-bottom: 15%;
+}

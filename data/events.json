@@ -1,0 +1,17 @@
+[
+  {"title":"Zakaz ICO(JSON) i zamknięcie giełd kryptowalut w Chinach","category":"gospodarka","date":"2017-09-01"},
+  {"title":"Korea Południowa rozważa zakaz handlu kryptowalutami","category":"gospodarka","date":"2018-01-01"},
+  {"title":"Chiny wprowadzają zakaz kopania kryptowalut","category":"gospodarka","date":"2021-05-01"},
+  {"title":"Chiny całkowicie zakazują obrotu kryptowalutami","category":"gospodarka","date":"2021-09-01"},
+  {"title":"Joe Biden podpisuje dekret wykonawczy ws. regulacji kryptowalut w USA","category":"gospodarka","date":"2022-03-09"},
+  {"title":"SEC pozywa Coinbase i Binance w USA","category":"gospodarka","date":"2023-06-05"},
+  {"title":"ETF-y spot na Ethereum dopuszczone do rozpatrzenia przez SEC","category":"gospodarka","date":"2024-03-01"},
+  {"title":"Uruchomienie Ethereum 2.0 (Beacon Chain)","category":"technologia","date":"2020-12-01"},
+  {"title":"Ethereum London Hard Fork (EIP-1559: zmiana modelu opłat)","category":"technologia","date":"2021-09-01"},
+  {"title":"Ethereum Merge: przejście z PoW na PoS","category":"technologia","date":"2022-09-15"},
+  {"title":"Bitcoin Taproot aktywowany (poprawa prywatności i skryptów)","category":"technologia","date":"2023-04-01"},
+  {"title":"Halving Bitcoina (czwarty w historii)","category":"technologia","date":"2024-05-01"},
+  {"title":"Elon Musk i Tesla ogłaszają zakup Bitcoina za 1,5 mld USD","category":"popkultura","date":"2021-01-08"},
+  {"title":"Elon Musk tweetuje o Dogecoinie → ogromny wzrost kursu","category":"popkultura","date":"2021-02-04"},
+  {"title":"Tesla zawiesza akceptację BTC z powodu emisji CO₂","category":"popkultura","date":"2021-05-12"}
+]

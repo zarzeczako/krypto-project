@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Analiza Wpływu Wydarzeń na Bitcoina</title>
+    <style>
+        body { font-family: Arial; margin: 30px; background-color: #f9f9f9; }
+        table { border-collapse: collapse; width: 100%; background: #fff; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #eee; }
+    </style>
+</head>
+<body>
+    <h1>Wydarzenia wpływające na Bitcoina</h1>
+    <table id="events-table">
+        <thead>
+            <tr>
+                <th>Data</th>
+                <th>Kategoria</th>
+                <th>Wydarzenie</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script>
+        fetch("/impact-analysis")
+            .then(response => response.json())
+            .then(data => {
+                const table = document.querySelector("#events-table tbody");
+                data.forEach(event => {
+                    const row = document.createElement("tr");
+                    row.innerHTML = `
+                        <td>${event.date}</td>
+                        <td>${event.category}</td>
+                        <td>${event.event}</td>
+                    `;
+                    table.appendChild(row);
+                });
+            });
+    </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Analiza wydarzeń – Kryptowaluty</title>
+
+    <!-- Select2 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+
+</head>
+<body>
+    <div class="sidebar">
+        <button onclick="window.location.href='/dashboard'" style="background-color: #ff4757">Powrót</button>
+        <button onclick="showAddEventModal()" style="margin-top: 10px; padding: 10px; width: 100%; background-color: #1e90ff; color: white;">
+            Dodaj wydarzenie
+        </button>
+
+        <h2>Analiza wydarzeń</h2>
+
+        <h3>Wybierz kryptowaluty</h3>
+        <div id="crypto-checkboxes"></div>
+
+        <h3>Wybierz wydarzenia</h3>
+        <select class="js-example-basic-multiple" id="event-select" name="events[]" multiple="multiple" style="width: 100%;"></select>
+
+        <button onclick="generateCharts()">Generuj wykresy</button>
+    </div>
+
+    <div class="main">
+        <div class="header">Analiza wpływu wydarzeń na kryptowaluty</div>
+        <div id="charts"></div>
+    </div>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@1.4.0/dist/chartjs-plugin-annotation.min.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Select2 -->
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+    <!-- Custom Script -->
+    <script src="{{ url_for('static', filename='analysis.js') }}"></script>
+
+
+    <!-- Modal -->
+    <div id="event-modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background-color:rgba(0,0,0,0.5); z-index:1000;">
+        <div style="background:white; width: 400px; margin: 100px auto; padding: 20px; border-radius: 10px; position: relative;">
+            <h2>Dodaj wydarzenie</h2>
+            <form id="event-form">
+                <label>Nazwa wydarzenia:<br><input type="text" name="title" required></label><br><br>
+                <label>Kategoria:<br>
+                    <select name="category" required>
+                        <option value="">-- wybierz kategorię --</option>
+                        <option value="gospodarka">Gospodarka</option>
+                        <option value="finanse">Finanse</option>
+                        <option value="cyberbezpieczeństwo">Cyberbezpieczeństwo</option>
+                        <option value="technologia">Technologia</option>
+                        <option value="popkultura">Popkultura</option>
+                        <option value="polityka">Polityka</option>
+                    </select>
+                </label><br><br>
+                <label>Data:<br><input type="date" name="date" required></label><br><br>
+                <button type="submit">Zapisz</button>
+                <button type="button" onclick="hideAddEventModal()" style="margin-left: 10px;">Anuluj</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

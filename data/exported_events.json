@@ -1,0 +1,248 @@
+[
+    {
+        "title": "Halving Bitcoina",
+        "category": "gospodarka",
+        "date": "2020-05-11",
+        "impact_strength": 0.9
+    },
+    {
+        "title": "Tesla kupuje Bitcoina",
+        "category": "popkultura",
+        "date": "2021-02-08",
+        "impact_strength": 0.85
+    },
+    {
+        "title": "Zakaz kryptowalut w Chinach",
+        "category": "polityka",
+        "date": "2021-09-24",
+        "impact_strength": 0.7
+    },
+    {
+        "title": "Start ETF na Bitcoina",
+        "category": "finanse",
+        "date": "2021-10-19",
+        "impact_strength": 0.75
+    },
+    {
+        "title": "Zakaz ICO i zamknięcie giełd kryptowalut w Chinach",
+        "category": "gospodarka",
+        "date": "2017-09-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Korea Południowa rozważa zakaz handlu kryptowalutami",
+        "category": "gospodarka",
+        "date": "2018-01-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Chiny wprowadzają zakaz kopania kryptowalut",
+        "category": "gospodarka",
+        "date": "2021-05-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Chiny całkowicie zakazują obrotu kryptowalutami",
+        "category": "gospodarka",
+        "date": "2021-09-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Joe Biden podpisuje dekret wykonawczy ws. regulacji kryptowalut w USA",
+        "category": "gospodarka",
+        "date": "2022-03-09",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "SEC pozywa Coinbase i Binance w USA",
+        "category": "gospodarka",
+        "date": "2023-06-05",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "ETF-y spot na Ethereum dopuszczone do rozpatrzenia przez SEC",
+        "category": "gospodarka",
+        "date": "2024-03-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Uruchomienie Ethereum 2.0 (Beacon Chain)",
+        "category": "technologia",
+        "date": "2020-12-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Ethereum London Hard Fork (EIP-1559: zmiana modelu opłat)",
+        "category": "technologia",
+        "date": "2021-09-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Ethereum Merge: przejście z PoW na PoS",
+        "category": "technologia",
+        "date": "2022-09-15",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Bitcoin Taproot aktywowany (poprawa prywatności i skryptów)",
+        "category": "technologia",
+        "date": "2023-04-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Halving Bitcoina (czwarty w historii)",
+        "category": "technologia",
+        "date": "2024-05-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Elon Musk i Tesla ogłaszają zakup Bitcoina za 1,5 mld USD",
+        "category": "popkultura",
+        "date": "2021-01-08",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Elon Musk tweetuje o Dogecoinie → ogromny wzrost kursu",
+        "category": "popkultura",
+        "date": "2021-02-04",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Tesla zawiesza akceptację BTC z powodu emisji CO₂",
+        "category": "popkultura",
+        "date": "2021-05-12",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "NFT „Everydays” Beeple’a sprzedane za $69 mln",
+        "category": "popkultura",
+        "date": "2021-04-11",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "El Salvador przyjmuje Bitcoina jako oficjalny środek płatniczy",
+        "category": "popkultura",
+        "date": "2021-06-09",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Bitcoin osiąga pierwszy raz $20,000",
+        "category": "finanse",
+        "date": "2017-12-17",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Pęknięcie bańki altcoinowej → masowe spadki",
+        "category": "finanse",
+        "date": "2018-01-16",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Bitcoin osiąga ATH ~$69,000",
+        "category": "finanse",
+        "date": "2021-11-10",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Upadek ekosystemu Terra (LUNA, UST)",
+        "category": "finanse",
+        "date": "2022-05-12",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Upadek giełdy FTX i aresztowanie Sama Bankman-Frieda",
+        "category": "finanse",
+        "date": "2022-11-11",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Bitcoin zyskuje po zatwierdzeniu pierwszych ETF-ów na futures BTC",
+        "category": "finanse",
+        "date": "2023-10-17",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "SEC zatwierdza ETF-y spot na Bitcoina w USA",
+        "category": "finanse",
+        "date": "2024-01-10",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Atak hakerski na Coincheck (kradzież 500 mln NEM)",
+        "category": "cyberbezpieczeństwo",
+        "date": "2018-01-26",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Exploit na Poly Network: skradziono $600 mln (częściowo zwrócone)",
+        "category": "cyberbezpieczeństwo",
+        "date": "2021-08-10",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Atak na giełdę HTX i Heco Chain – straty ponad $100 mln",
+        "category": "cyberbezpieczeństwo",
+        "date": "2023-11-22",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "El Salvador legalizuje Bitcoina jako środek płatniczy (decyzja prezydenta Nayiba Bukele)",
+        "category": "polityka",
+        "date": "2021-06-09",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Wojna Rosja–Ukraina: wzrost znaczenia kryptowalut jako alternatywnego środka transferu pieniędzy",
+        "category": "polityka",
+        "date": "2022-03-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Rosja zapowiada użycie kryptowalut w międzynarodowym handlu (ominiecie sankcji)",
+        "category": "polityka",
+        "date": "2022-05-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Republikanie w USA proponują ustawę ograniczającą rolę CBDC",
+        "category": "polityka",
+        "date": "2023-01-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Donald Trump oficjalnie ogłasza poparcie dla kryptowalut",
+        "category": "polityka",
+        "date": "2024-07-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Donald Trump wygrywa wybory prezydenckie w USA",
+        "category": "polityka",
+        "date": "2025-01-20",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Trump ogłasza plan ws. promowania innowacji blockchain w USA",
+        "category": "polityka",
+        "date": "2025-02-10",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Nigeria znosi ograniczenia wobec kryptowalut",
+        "category": "polityka",
+        "date": "2023-06-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Unia Europejska zatwierdza regulacje MiCA",
+        "category": "polityka",
+        "date": "2022-12-01",
+        "impact_strength": 0.5
+    },
+    {
+        "title": "Gubernator Florydy zakazuje użycia CBDC w stanie",
+        "category": "polityka",
+        "date": "2023-04-01",
+        "impact_strength": 0.5
+    }
+]
